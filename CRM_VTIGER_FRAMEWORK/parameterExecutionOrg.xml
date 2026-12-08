@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="tests" name="Suite">
+	<listeners>
+		<listener class-name="com.crm.Listenerutility.ListenerExtentReports"></listener>
+	</listeners>
+	<test name="Test1">
+		<parameter name="BROWSER" value="chrome"></parameter>
+		<classes>
+			<class name="com.crm.testNg.ParameterUtilityOrg.CreateOrgwithIndustryAndTypeParameterUtility" />
+		</classes>
+	</test> <!--Test -->
+	<test name="Test2">
+		<parameter name="BROWSER" value="firefox"></parameter>
+		<classes>
+			<class name="com.crm.testNg.ParameterUtilityOrg.CreateOrgWithNameTestNgParameterUtility" />
+		</classes>
+	</test>
+	<test name="Test3">
+		<parameter name="BROWSER" value="edge"></parameter>
+		<classes>
+			<class name="com.crm.testNg.ParameterUtilityOrg.CreateOrgwithPhoneNoTestNgParameterUtility" />
+		</classes>
+	</test>
+</suite> <!--Suite -->

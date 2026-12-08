@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-03T12:46:25 IST" name="Suite" finished-at="2026-12-03T12:47:30 IST" duration-ms="64925">
+    <groups>
+    </groups>
+    <test started-at="2026-12-03T12:46:25 IST" name="Test" finished-at="2026-12-03T12:47:30 IST" duration-ms="64925">
+      <class name="com.crm.testNg.BaseUtilityOrg.CreateOrgWithNameTestNgBaseUtility">
+        <test-method is-config="true" signature="ConfigBC()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgWithNameTestNgBaseUtility@22ff4249]" started-at="2026-12-03T12:46:47 IST" name="ConfigBC" finished-at="2026-12-03T12:46:50 IST" duration-ms="2557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBC -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgWithNameTestNgBaseUtility@22ff4249]" started-at="2026-12-03T12:46:50 IST" name="ConfigBM" finished-at="2026-12-03T12:46:55 IST" duration-ms="4762" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method signature="CreateOrg()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgWithNameTestNgBaseUtility@22ff4249]" started-at="2026-12-03T12:46:55 IST" name="CreateOrg" finished-at="2026-12-03T12:47:08 IST" duration-ms="13112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateOrg -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgWithNameTestNgBaseUtility@22ff4249]" started-at="2026-12-03T12:47:08 IST" name="ConfigAM" finished-at="2026-12-03T12:47:08 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigAC()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgWithNameTestNgBaseUtility@22ff4249]" started-at="2026-12-03T12:47:08 IST" name="ConfigAC" finished-at="2026-12-03T12:47:08 IST" duration-ms="656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAC -->
+      </class> <!-- com.crm.testNg.BaseUtilityOrg.CreateOrgWithNameTestNgBaseUtility -->
+      <class name="com.crm.testNg.BaseUtilityOrg.CreateOrgwithPhoneNoTestNgBaseUtility">
+        <test-method is-config="true" signature="ConfigBC()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithPhoneNoTestNgBaseUtility@2d1ef81a]" started-at="2026-12-03T12:47:08 IST" name="ConfigBC" finished-at="2026-12-03T12:47:12 IST" duration-ms="3173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBC -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithPhoneNoTestNgBaseUtility@2d1ef81a]" started-at="2026-12-03T12:47:12 IST" name="ConfigBM" finished-at="2026-12-03T12:47:16 IST" duration-ms="4321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method signature="CreateOrg()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithPhoneNoTestNgBaseUtility@2d1ef81a]" started-at="2026-12-03T12:47:16 IST" name="CreateOrg" finished-at="2026-12-03T12:47:29 IST" duration-ms="13237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateOrg -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithPhoneNoTestNgBaseUtility@2d1ef81a]" started-at="2026-12-03T12:47:29 IST" name="ConfigAM" finished-at="2026-12-03T12:47:29 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigAC()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithPhoneNoTestNgBaseUtility@2d1ef81a]" started-at="2026-12-03T12:47:29 IST" name="ConfigAC" finished-at="2026-12-03T12:47:30 IST" duration-ms="676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAC -->
+      </class> <!-- com.crm.testNg.BaseUtilityOrg.CreateOrgwithPhoneNoTestNgBaseUtility -->
+      <class name="com.crm.testNg.BaseUtilityOrg.CreateOrgwithIndustryAndTypeBaseUtility">
+        <test-method is-config="true" signature="ConfigBS()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithIndustryAndTypeBaseUtility@38425407]" started-at="2026-12-03T12:46:25 IST" name="ConfigBS" finished-at="2026-12-03T12:46:25 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBS -->
+        <test-method is-config="true" signature="ConfigBC()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithIndustryAndTypeBaseUtility@38425407]" started-at="2026-12-03T12:46:25 IST" name="ConfigBC" finished-at="2026-12-03T12:46:28 IST" duration-ms="3229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBC -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithIndustryAndTypeBaseUtility@38425407]" started-at="2026-12-03T12:46:28 IST" name="ConfigBM" finished-at="2026-12-03T12:46:33 IST" duration-ms="4849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method signature="CreateOrg()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithIndustryAndTypeBaseUtility@38425407]" started-at="2026-12-03T12:46:33 IST" name="CreateOrg" finished-at="2026-12-03T12:46:47 IST" duration-ms="13563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateOrg -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithIndustryAndTypeBaseUtility@38425407]" started-at="2026-12-03T12:46:47 IST" name="ConfigAM" finished-at="2026-12-03T12:46:47 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigAC()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithIndustryAndTypeBaseUtility@38425407]" started-at="2026-12-03T12:46:47 IST" name="ConfigAC" finished-at="2026-12-03T12:46:47 IST" duration-ms="686" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAC -->
+        <test-method is-config="true" signature="ConfigAS()[pri:0, instance:com.crm.testNg.BaseUtilityOrg.CreateOrgwithIndustryAndTypeBaseUtility@38425407]" started-at="2026-12-03T12:47:30 IST" name="ConfigAS" finished-at="2026-12-03T12:47:30 IST" duration-ms="1" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "java.sql.Connection.close()" because "this.con" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "java.sql.Connection.close()" because "this.con" is null
+at com.crm.generic.databaseutility.databaseUtility.closeDbConnection(databaseUtility.java:26)
+at com.comcast.crm.BaseUtility.BaseClass.ConfigAS(BaseClass.java:91)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:386)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAS -->
+      </class> <!-- com.crm.testNg.BaseUtilityOrg.CreateOrgwithIndustryAndTypeBaseUtility -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

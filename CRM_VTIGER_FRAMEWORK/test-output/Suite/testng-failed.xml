@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <groups>
+      <run>
+        <include name="SmokeTesting"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.crm.GroupEexcutiontestNg.contacts.CreateOrgWithName">
+        <methods>
+          <include name="ConfigBM"/>
+          <include name="CreateOrgwithName"/>
+          <include name="ConfigAM"/>
+          <include name="ConfigBC"/>
+          <include name="ConfigBS"/>
+          <include name="ConfigAC"/>
+          <include name="ConfigAS"/>
+        </methods>
+      </class> <!-- com.crm.GroupEexcutiontestNg.contacts.CreateOrgWithName -->
+      <class name="com.crm.GroupEexcutiontestNg.contacts.CreateContactsWithDate">
+        <methods>
+          <include name="ConfigAS"/>
+        </methods>
+      </class> <!-- com.crm.GroupEexcutiontestNg.contacts.CreateContactsWithDate -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

@@ -1,0 +1,46 @@
+package com.crm.testNgGroupEexcution;
+
+import java.io.IOException;
+
+import org.apache.poi.EncryptedDocumentException;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import com.comcast.crm.BaseUtility.BaseClass;
+import com.comcast.crm.objectRepositoryUtility.CreateNewOrgPage;
+import com.comcast.crm.objectRepositoryUtility.HomePage;
+import com.comcast.crm.objectRepositoryUtility.OrgInfoPage;
+import com.comcast.crm.objectRepositoryUtility.OrgPage;
+import com.crm.generic.fileutility.ExcelUtility;
+import com.crm.generic.webdriverutility.JavaUtility;
+
+public class CreateOrgwithPhoneNo extends BaseClass {
+
+	HomePage hp = new HomePage(driver);
+	OrgPage Op = new OrgPage(driver);
+	CreateNewOrgPage cno = new CreateNewOrgPage(driver);
+	ExcelUtility elib = new ExcelUtility();
+	JavaUtility jlib = new JavaUtility();	
+	OrgInfoPage oip = new OrgInfoPage(driver);
+	
+	
+	@Test(groups = "regression testing ")
+	public void CreateOrgwithPhno() throws EncryptedDocumentException, IOException {
+		
+
+		
+
+		String OrgName = elib.getDataFromExcel("Organisation",7,2)+ jlib.getRandomNum();
+		String PhNo = elib.getDataFromExcel("Organisation",7,3);
+		
+		hp.Orgclick();
+		Op.CreateOrgClick();
+		cno.CreateOrg(OrgName,PhNo);
+		cno.SaveButton();
+
+		String name = oip.validationwithPhone();
+
+		Assert.assertEquals(name,PhNo);
+	}
+
+}
