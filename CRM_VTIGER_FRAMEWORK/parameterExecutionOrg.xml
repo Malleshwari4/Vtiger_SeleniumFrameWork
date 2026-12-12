@@ -7,19 +7,19 @@
 	<test name="Test1">
 		<parameter name="BROWSER" value="chrome"></parameter>
 		<classes>
-			<class name="com.crm.testNg.ParameterUtilityOrg.CreateOrgwithIndustryAndTypeParameterUtility" />
+			<class name="com.crm.testNg.ParameterUtilityOrg.CreateOrgwithIndustryAndTypeParameterUtilitytest" />
 		</classes>
 	</test> <!--Test -->
 	<test name="Test2">
 		<parameter name="BROWSER" value="firefox"></parameter>
 		<classes>
-			<class name="com.crm.testNg.ParameterUtilityOrg.CreateOrgWithNameTestNgParameterUtility" />
+			<class name="com.crm.testNg.ParameterUtilityOrg.CreateOrgWithNameTestNgParameterUtilitytest" />
 		</classes>
 	</test>
 	<test name="Test3">
 		<parameter name="BROWSER" value="edge"></parameter>
 		<classes>
-			<class name="com.crm.testNg.ParameterUtilityOrg.CreateOrgwithPhoneNoTestNgParameterUtility" />
+			<class name="com.crm.testNg.ParameterUtilityOrg.CreateOrgwithPhoneNoTestNgParameterUtilitytest" />
 		</classes>
 	</test>
 </suite> <!--Suite -->

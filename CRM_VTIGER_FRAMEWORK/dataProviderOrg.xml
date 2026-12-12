@@ -6,9 +6,9 @@
 	</listeners>
   <test thread-count="5" name="Test">
     <classes>
-      <class name="com.crm.TestNgDataProviderOrg.CreateOrgwithIndustryTypeDataProvider"/>
-      <class name="com.crm.TestNgDataProviderOrg.CreateOrgWithNameDataProvider"/>
-      <class name="com.crm.TestNgDataProviderOrg.CreateOrgwithPhoneNoDataProvider"/>
+      <class name="com.crm.TestNgDataProviderOrg.CreateOrgwithIndustryTypeDataProvidertest"/>
+      <class name="com.crm.TestNgDataProviderOrg.CreateOrgWithNameDataProvidertest"/>
+      <class name="com.crm.TestNgDataProviderOrg.CreateOrgwithPhoneNoDataProvidertest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

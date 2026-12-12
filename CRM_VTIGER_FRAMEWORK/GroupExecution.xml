@@ -11,10 +11,10 @@
 		</run>
 	</groups>
     <classes>
-      <class name="com.crm.testNgGroupEexcution.CreateContactsWithDate"/>
-       <class name="com.crm.testNgGroupEexcution.CreateContactsWithName"/>
-       <class name="com.crm.testNgGroupEexcution.CreateOrgWithName"/>
-       <class name="com.crm.testNgGroupEexcution.CreateOrgwithPhoneNo"/>
+      <class name="com.crm.testNgGroupEexcution.CreateContactsWithDatetest"/>
+       <class name="com.crm.testNgGroupEexcution.CreateContactsWithNametest"/>
+       <class name="com.crm.testNgGroupEexcution.CreateOrgWithNametest"/>
+       <class name="com.crm.testNgGroupEexcution.CreateOrgwithPhoneNotest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

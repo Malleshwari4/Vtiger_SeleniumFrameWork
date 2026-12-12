@@ -6,12 +6,12 @@
 	</listeners>
   <test name="Test1">
     <classes>
-     <class name="com.crm.testNg.Org.CreateOrgWithNameTestNg"/>
+     <class name="com.crm.testNg.BaseUtilityOrg.CreateOrgwithIndustryAndTypeBaseUtilitytest"/>
     </classes>
   </test> <!-- Test -->
   <test name="Test2">
     <classes>
-      <class name="com.crm.testNg.Org.CreateOrgWithNameTestNg"/>
+      <class name="com.crm.testNg.BaseUtilityOrg.CreateOrgWithNameTestNgBaseUtilitytest"/>
     </classes>
   </test> 
 </suite> <!-- Suite -->

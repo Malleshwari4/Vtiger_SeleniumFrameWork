@@ -6,9 +6,9 @@
 	</listeners>
   <test thread-count="5" name="Test">
     <classes>
-      <class name="com.crm.TestNgDataProviderContacts.CreateContactWithSupportDate"/>
-      <class name="com.crm.TestNgDataProviderContacts.CreateContactWithOrg"/>
-      <class name="com.crm.TestNgDataProviderContacts.CreateContactsWithName"/>
+      <class name="com.crm.TestNgDataProviderContacts.CreateContactsWithNametest"/>
+      <class name="com.crm.TestNgDataProviderContacts.CreateContactsWithNametest"/>
+      <class name="com.crm.TestNgDataProviderContacts.CreateContactWithSupportDatetest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
